@@ -1,0 +1,4 @@
+Ini adalah baris pertama dari file1.
+Ini adalah baris kedua dari file1.
+Ini adalah baris ketiga dari file1.
+
